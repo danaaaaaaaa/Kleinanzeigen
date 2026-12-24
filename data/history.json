@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T23:00:20+00:00",
+ "updated": "2026-12-24T03:19:26+00:00",
  "products": {
   "ps5": {
    "threshold": 350.0,
-   "baseline": 610,
+   "baseline": 610.0,
    "snapshots": [
     {
      "t": "2026-11-22T18:19:05+00:00",
@@ -582,6 +582,13 @@
     {
      "t": "2026-12-23T23:00:05+00:00",
      "count": 51,
+     "median": 600,
+     "min": 150,
+     "p25": 550
+    },
+    {
+     "t": "2026-12-24T03:19:11+00:00",
+     "count": 48,
      "median": 600,
      "min": 150,
      "p25": 550
@@ -20755,7 +20762,7 @@
      "price": 679,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-digital-edition-ps5-1-jahr-garantie/3595791660-227-17009",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true,
+     "active": false,
      "prev_price": 699
     },
     "3602785252": {
@@ -21533,7 +21540,7 @@
      "price": 649,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-825gb-neu-ovp-versiegelt-/3600021973-279-9593",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true,
+     "active": false,
      "prev_price": 699
     },
     "3603259080": {
@@ -24416,7 +24423,7 @@
      "price": 649,
      "url": "https://www.kleinanzeigen.de/s-anzeige/sony-ps5-disc-edition-cfi-1016a-825-gb-dbrand-darkplates-ovp/3603380054-279-3111",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true,
+     "active": false,
      "prev_price": 699
     },
     "3604717359": {
@@ -27099,7 +27106,7 @@
      "price": 700,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-neuwertig/3604339542-279-4630",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606125926": {
      "first_seen": "2026-12-23T02:25:11+00:00",
@@ -27490,8 +27497,8 @@
      "title": "PlayStation 5 Slim Konsole 825GB mit DualSense Controller",
      "price": 700,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-slim-konsole-825gb-mit-dualsense-controller/3592635459-279-7532",
-     "last_seen": "2026-12-23T10:09:20+00:00",
-     "active": false
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
     },
     "3606252942": {
      "first_seen": "2026-12-23T10:09:20+00:00",
@@ -28251,7 +28258,7 @@
      "price": 600,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps-5-digital-edition-controller/3606699136-279-7995",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606698612": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28259,7 +28266,7 @@
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta6-ps5-dualsense-limited-edition-controller-playstation-5-neu/3606698612-279-5473",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606698529": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28267,7 +28274,7 @@
      "price": 500,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-slim-825gb/3606698529-279-7764",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3603652537": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28275,7 +28282,7 @@
      "price": 699,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-slim-disc-edition/3603652537-279-1941",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606697732": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28283,7 +28290,7 @@
      "price": 550,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-konsole-mit-2-controllern-headset-5-spielen/3606697732-279-3520",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606697652": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28291,7 +28298,7 @@
      "price": 700,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-digital-neu-mit-rechnung/3606697652-279-3370",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606697438": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28299,7 +28306,7 @@
      "price": 500,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-digital-edition-zu-verkaufen/3606697438-279-27700",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606697224": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28307,7 +28314,7 @@
      "price": 600,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-digital-version/3606697224-279-7613",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606697085": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28315,7 +28322,7 @@
      "price": 650,
      "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-slim-1-tb-disc-inkl-controller-ps5-konsole/3606697085-279-4542",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606696875": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28323,7 +28330,7 @@
      "price": 680,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-digital-edition-825gb-2-controller-neu-ovp/3606696875-279-3358",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606696073": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28331,7 +28338,7 @@
      "price": 700,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-zuverkaufen-perfektes-weihnachtsgeschenk-/3606696073-298-1125",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606695314": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28339,7 +28346,7 @@
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-controller-dualsense-gta-vi-limited-edition-schwarz-neu-ovp/3606695314-279-9397",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606693180": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28347,7 +28354,7 @@
      "price": 629,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-slim-disk-version-wie-neu/3606693180-279-2118",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606691116": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28355,7 +28362,7 @@
      "price": 599,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-slim-digital-edition-wie-neu-ovp-zubehoer/3606691116-279-17498",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606694297": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28363,7 +28370,7 @@
      "price": 500,
      "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-ps5-disc-edition-825-gb-inkl-kabel/3606694297-279-2452",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606693745": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28371,7 +28378,7 @@
      "price": 549,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-ps5-slim-digitale-version-top-zustand-rechnung/3606693745-279-49",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606693496": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28379,7 +28386,7 @@
      "price": 685,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-disc-edition-1tb-wie-neu-/3606693496-279-989",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3585267520": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28387,7 +28394,7 @@
      "price": 650,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-digital-edition/3585267520-279-2897",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606691514": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28395,7 +28402,7 @@
      "price": 600,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-slim-digital-1-monat-alt/3606691514-279-1750",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606691160": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28403,7 +28410,7 @@
      "price": 550,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-slim-digital-ps5-digital-1tb/3606691160-279-1060",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606691066": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28411,7 +28418,7 @@
      "price": 629,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-playstation-5-cfi-1016a-bluray-disc-edition-generalueberholt/3606691066-279-4173",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606690823": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28419,7 +28426,7 @@
      "price": 660,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-slim-disc-version-1tb/3606690823-279-2140",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606690149": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28427,7 +28434,7 @@
      "price": 600,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5/3606690149-279-2057",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606689900": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28435,7 +28442,7 @@
      "price": 590,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-disc/3606689900-279-303",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606688359": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28443,7 +28450,7 @@
      "price": 450,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-500-gb-mit-controller-gebraucht/3606688359-279-7194",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606688191": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28451,7 +28458,7 @@
      "price": 649,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-slim-disc-1tb/3606688191-279-1670",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606688052": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28459,7 +28466,7 @@
      "price": 625,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-slim-1tb-controller-wie-neu/3606688052-279-8145",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606686733": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28467,7 +28474,7 @@
      "price": 500,
      "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-disc-version-825gb/3606686733-279-3727",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3605411416": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28475,7 +28482,7 @@
      "price": 650,
      "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-digital-edition-2x-controller-1-tb-ovp/3605411416-279-9630",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606686103": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28483,7 +28490,7 @@
      "price": 689,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-digital-edition-slim-825-gb-neu-ovp/3606686103-279-1679",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606685734": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28491,7 +28498,7 @@
      "price": 570,
      "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-konsole-gebraucht/3606685734-279-3073",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606685674": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28499,7 +28506,7 @@
      "price": 700,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-slim-edition-digital/3606685674-279-3418",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606684940": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28507,7 +28514,7 @@
      "price": 649,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-slim-digital-version/3606684940-227-7609",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606684838": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28515,7 +28522,7 @@
      "price": 550,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-slim/3606684838-227-3074",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606683939": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28523,7 +28530,7 @@
      "price": 510,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-disc-version-inkl-controller/3606683939-279-1036",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606683882": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28531,7 +28538,7 @@
      "price": 630,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-disc-edition-cfi-1208a-firmware-13-60-jailbreak-faehig/3606683882-279-26472",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606683500": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28539,7 +28546,7 @@
      "price": 550,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-ovp-2controller/3606683500-279-2139",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606678191": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28547,7 +28554,7 @@
      "price": 660,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-slim-1-tb/3606678191-279-4907",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606682493": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28555,7 +28562,7 @@
      "price": 300,
      "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5/3606682493-279-4217",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606681372": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28563,7 +28570,7 @@
      "price": 550,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-disc-edition-825gb-mit-controller/3606681372-279-7654",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606681123": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28571,7 +28578,7 @@
      "price": 190,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-portal-5-monate-alt-mit-rechnung-und-rest-garantie/3606681123-279-1832",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606680768": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28579,7 +28586,7 @@
      "price": 700,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-mit-controller-1tb/3606680768-279-1578",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606679803": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28587,7 +28594,7 @@
      "price": 600,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-slim-digital-edition-1tb-top-zustand-mit-zubehoer/3606679803-279-7974",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606679738": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28595,7 +28602,7 @@
      "price": 600,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-slim-825gb-digital-top-zustand-weihnachtsgeschenk/3606679738-279-19496",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606679621": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28603,7 +28610,7 @@
      "price": 550,
      "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-konsole/3606679621-279-17314",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606679509": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28611,7 +28618,7 @@
      "price": 600,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-mit-1-controller-/3606679509-279-3195",
      "last_seen": "2026-12-23T23:00:05+00:00",
-     "active": true
+     "active": false
     },
     "3606679406": {
      "first_seen": "2026-12-23T23:00:05+00:00",
@@ -28619,14 +28626,386 @@
      "price": 650,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-disc-version-controller/3606679406-279-1858",
      "last_seen": "2026-12-23T23:00:05+00:00",
+     "active": false
+    },
+    "3606338628": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PS5 Slim Digital 1TB | OVP | Top Zustand | Kostenlose Lieferung",
+     "price": 585,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-slim-digital-1tb-ovp-top-zustand-kostenlose-lieferung/3606338628-279-2472",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606716859": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PlayStation VR Brille mit Controller(Neu)",
+     "price": 349,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-vr-brille-mit-controller-neu-/3606716859-227-1819",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606716568": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PlayStation 5 pro Controller",
+     "price": 150,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-pro-controller/3606716568-227-8325",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606715573": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PlayStation 5 set",
+     "price": 580,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-set/3606715573-279-2057",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606714882": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Sony PloyStation 5",
+     "price": 550,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/sony-ploystation-5/3606714882-279-9029",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606714854": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PS5 Slim Disc Edition",
+     "price": 500,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-slim-disc-edition/3606714854-279-1966",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606714826": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Playstation 5 Digital UNGEÖFFNET PS5",
+     "price": 680,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-digital-ungeoeffnet-ps5/3606714826-279-16351",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606714337": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Sony PlayStation 5 Konsole 1TB mit Laufwerk",
+     "price": 650,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-konsole-1tb-mit-laufwerk/3606714337-279-2812",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606714105": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Play Station digital Edition ohne Disc mit GTA6 dazu.",
+     "price": 699,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/play-station-digital-edition-ohne-disc-mit-gta6-dazu-/3606714105-279-1662",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606713068": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Sony PlayStation 5 Konsole",
+     "price": 600,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-konsole/3606713068-279-4550",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606712776": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Sony PlayStation 5 & 2 Controller",
+     "price": 700,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-2-controller/3606712776-279-4550",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606712752": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PLAYSTATION SLIM 1tb disc + 2 CONTR.",
+     "price": 700,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-slim-1tb-disc-2-contr-/3606712752-279-2122",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606712572": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PlayStation 5 Disc sehr seltene niedrige Firmware 6.00 FW PS5",
+     "price": 700,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-disc-sehr-seltene-niedrige-firmware-6-00-fw-ps5/3606712572-279-6417",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606711532": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Playstation 5",
+     "price": 630,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5/3606711532-279-16395",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606711465": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Sony PlayStation 5 + Controller & alle Kabeln",
+     "price": 650,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-controller-alle-kabeln/3606711465-279-9632",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606711342": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Sony PlayStation 5 Digital Edition 825GB in OVP mit Rechnung",
+     "price": 700,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-digital-edition-825gb-in-ovp-mit-rechnung/3606711342-279-4285",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606710950": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PS5 Slim Tausch gegen Gaming PC",
+     "price": 550,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-slim-tausch-gegen-gaming-pc/3606710950-279-18851",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606710845": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PlayStation 5 Slim Digital mit Controller",
+     "price": 515,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-slim-digital-mit-controller/3606710845-279-2024",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606710710": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "OVP vorhanden, PlayStation 5 Slim Digital + Controller",
+     "price": 570,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ovp-vorhanden-playstation-5-slim-digital-controller/3606710710-279-1289",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606709656": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Ps5 slim zu verkaufen nur Abholung!!!!!",
+     "price": 400,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-slim-zu-verkaufen-nur-abholung-/3606709656-279-1739",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606709599": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Playstastion 5",
+     "price": 550,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/playstastion-5/3606709599-279-1100",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606708208": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Sony PlayStation 5 - 1 Jahr Restgarantie",
+     "price": 500,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-1-jahr-restgarantie/3606708208-279-3257",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3604722944": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Sony PlayStation 5 Digital Edition - Neu & OVP",
+     "price": 698,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-digital-edition-neu-ovp/3604722944-279-6836",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606708198": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PS5 1. Generation Digital, 2 Controller und Ladestation",
+     "price": 600,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-1-generation-digital-2-controller-und-ladestation/3606708198-227-27970",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606707805": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Top PlayStation 5 Slim Digital Edition (1 TB SSD)",
+     "price": 650,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/top-playstation-5-slim-digital-edition-1-tb-ssd-/3606707805-279-1209",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606706246": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Sony PlayStation 5 Konsole",
+     "price": 650,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-konsole/3606706246-279-1578",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606705898": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PlayStation 5 Disc Edition + 2 Controllern + Ladestation",
+     "price": 690,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-disc-edition-2-controllern-ladestation/3606705898-279-21152",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606705890": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PS5 825 GB",
+     "price": 600,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-825-gb/3606705890-279-1619",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606705881": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PS fünf mit Laufwerk",
+     "price": 650,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ps-fuenf-mit-laufwerk/3606705881-279-5073",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606705741": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Sony PlayStation 5 Slim Digital Edition 825GB",
+     "price": 690,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-slim-digital-edition-825gb/3606705741-279-2653",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606705711": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PlayStation 5 - 1 TB zu verkaufen inkl. Garantie",
+     "price": 530,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-1-tb-zu-verkaufen-inkl-garantie/3606705711-279-17009",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606705600": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Logitech Gaming Lenkrad Set (G29) mit Ständer für PS5/4, PC/Mac",
+     "price": 250,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/logitech-gaming-lenkrad-set-g29-mit-staender-fuer-ps5-4-pc-mac/3606705600-279-4944",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606705568": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PlayStation 5 slim + viel Zubehör",
+     "price": 699,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-slim-viel-zubehoer/3606705568-279-1324",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606705476": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PlayStation 5 Disc Edition",
+     "price": 650,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-disc-edition/3606705476-279-6534",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606705101": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Sony PlayStation 5 Portal Remote-Player",
+     "price": 200,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-portal-remote-player/3606705101-279-7947",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606704979": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Ps5 & 1 controller",
+     "price": 599,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-1-controller/3606704979-279-6377",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606704815": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Ps5 slim digital Edition mit Zubehör 1 TB WIE NEU‼️",
+     "price": 650,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-slim-digital-edition-mit-zubehoer-1-tb-wie-neu-/3606704815-279-4289",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606704724": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PlayStation 5 1TB 2 Controller",
+     "price": 650,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-1tb-2-controller/3606704724-279-1967",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606704563": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PlayStation 5 Digital Edition inkl. Garantie & OVP Neuwertig PS5",
+     "price": 600,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-digital-edition-inkl-garantie-ovp-neuwertig-ps5/3606704563-279-3163",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606704340": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Ps5 (ohne Karton ohne Controller)",
+     "price": 550,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-ohne-karton-ohne-controller-/3606704340-279-4522",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606703793": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PS5, 1 TB, mit CD-Laufwerk – inkl. Rechnung & Versand",
+     "price": 550,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-1-tb-mit-cd-laufwerk-inkl-rechnung-versand/3606703793-279-9417",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606703697": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "PS5 Disc Edition – 1 TB Voll funktionsfähig",
+     "price": 600,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-disc-edition-1-tb-voll-funktionsfaehig/3606703697-279-5589",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606703690": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Sony PlayStation 5 Digital Edition Konsole mit Controller",
+     "price": 590,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-digital-edition-konsole-mit-controller/3606703690-279-6806",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606703542": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Sony PlayStation 5 Disk Edition mit rotem Controller",
+     "price": 700,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-disk-edition-mit-rotem-controller/3606703542-279-4905",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606703532": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Sony PlayStation 5 Disc Edition (PS5 mit Laufwerk) - 1 TB",
+     "price": 700,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-disc-edition-ps5-mit-laufwerk-1-tb/3606703532-279-9307",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606703007": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "Play Station 5",
+     "price": 490,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/play-station-5/3606703007-279-1850",
+     "last_seen": "2026-12-24T03:19:11+00:00",
+     "active": true
+    },
+    "3606702877": {
+     "first_seen": "2026-12-24T03:19:11+00:00",
+     "title": "playstation 5",
+     "price": 650,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5/3606702877-279-7106",
+     "last_seen": "2026-12-24T03:19:11+00:00",
      "active": true
     }
    },
    "notified": [
-    "3579788946",
-    "2774524917",
-    "3579796908",
-    "3579848091",
     "3579876645",
     "3579895474",
     "3579865839",
@@ -29122,12 +29501,16 @@
     "3606698612",
     "3606695314",
     "3606681123",
-    "3606682493"
+    "3606682493",
+    "3606716568",
+    "3606705101",
+    "3606705600",
+    "3606716859"
    ]
   },
   "iphone13": {
-   "threshold": 203.60000000000002,
-   "baseline": 254.5,
+   "threshold": 204.0,
+   "baseline": 255,
    "snapshots": [
     {
      "t": "2026-11-22T18:19:10+00:00",
@@ -29716,6 +30099,13 @@
      "median": 270,
      "min": 150,
      "p25": 216
+    },
+    {
+     "t": "2026-12-24T03:19:15+00:00",
+     "count": 51,
+     "median": 260,
+     "min": 150,
+     "p25": 220
     }
    ],
    "listings": {
@@ -44995,7 +45385,7 @@
      "title": "iPhone 13 Pro 126GB",
      "price": 300,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-126gb/3598869235-173-16394",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true,
      "prev_price": 340
     },
@@ -50569,7 +50959,7 @@
      "price": 475,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-pro-max-256gb-sierra-blau-zubehoer-top-zustand-/3603028125-173-5532",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3603261616": {
      "first_seen": "2026-12-19T14:14:41+00:00",
@@ -52025,8 +52415,8 @@
      "title": "Apple iPhone 13 Pro 128 GB mit Zubehör",
      "price": 350,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-pro-128-gb-mit-zubehoer/3604088666-173-6861",
-     "last_seen": "2026-12-23T17:22:24+00:00",
-     "active": false
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
     },
     "3604126887": {
      "first_seen": "2026-12-20T13:23:42+00:00",
@@ -52739,7 +53129,7 @@
      "price": 315,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-pro-max-256gb/3600939656-173-1896",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true,
+     "active": false,
      "prev_price": 330
     },
     "3604668635": {
@@ -53771,8 +54161,8 @@
      "title": "iPhone 13 Pro 512GB",
      "price": 400,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-512gb/3604352425-173-21492",
-     "last_seen": "2026-12-23T17:22:24+00:00",
-     "active": false
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
     },
     "3605282004": {
      "first_seen": "2026-12-21T19:01:27+00:00",
@@ -54141,7 +54531,7 @@
      "price": 299,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-512-gb-sierra-blau-ohne-sim-lock-mit-ovp/3588772588-173-6528",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3605418563": {
      "first_seen": "2026-12-22T01:28:50+00:00",
@@ -54692,8 +55082,8 @@
      "title": "Iphone 13 128GB Weiß Apple Watch 8 GPS PayPal",
      "price": 260,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-128gb-weiss-apple-watch-8-gps-paypal/3605665660-173-207",
-     "last_seen": "2026-12-23T10:09:25+00:00",
-     "active": false
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
     },
     "3605912286": {
      "first_seen": "2026-12-22T16:50:45+00:00",
@@ -56213,7 +56603,7 @@
      "price": 350,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro/3606498117-173-2016",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606563943": {
      "first_seen": "2026-12-23T17:22:24+00:00",
@@ -56588,7 +56978,7 @@
      "title": "iPhone 13 in rosa",
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-in-rosa/3606699425-173-8410",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606699422": {
@@ -56596,7 +56986,7 @@
      "title": "iphone 13 Pro 128 GB Graphit Grau",
      "price": 300,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-128-gb-graphit-grau/3606699422-173-9340",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606698030": {
@@ -56604,7 +56994,7 @@
      "title": "iPhone 13promax",
      "price": 400,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13promax/3606698030-173-3507",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606696131": {
@@ -56612,7 +57002,7 @@
      "title": "iPhone 13 256GB midnight blue",
      "price": 250,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-256gb-midnight-blue/3606696131-173-1057",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606694713": {
@@ -56620,7 +57010,7 @@
      "title": "iPhone 13 Pro Max",
      "price": 330,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-max/3606694713-173-1266",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606694036": {
@@ -56629,14 +57019,14 @@
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-mini-128-gb-blau/3606694036-173-5688",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606693971": {
      "first_seen": "2026-12-23T23:00:10+00:00",
      "title": "iPhone 13 Pro Max",
      "price": 350,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-max/3606693971-173-3341",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606691775": {
@@ -56644,7 +57034,7 @@
      "title": "Apple iPhone 13 Pro – 512 GB – Gold – sehr gepflegt inkl. Zubehör",
      "price": 320,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-pro-512-gb-gold-sehr-gepflegt-inkl-zubehoer/3606691775-173-1333",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606690083": {
@@ -56652,7 +57042,7 @@
      "title": "iPhone 13 Pro Max Gold 256 gb",
      "price": 480,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-max-gold-256-gb/3606690083-173-2650",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606688238": {
@@ -56660,7 +57050,7 @@
      "title": "Apple IPhone 13 Mini 128 GB (Mitternacht) AirPods Gen. 3",
      "price": 220,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-mini-128-gb-mitternacht-airpods-gen-3/3606688238-173-5042",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606687656": {
@@ -56668,7 +57058,7 @@
      "title": "iPhone 13 Pro, Farbe Sierra Blue, 256 GB, sehr guter Zustand",
      "price": 299,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-farbe-sierra-blue-256-gb-sehr-guter-zustand/3606687656-173-9103",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606687107": {
@@ -56676,7 +57066,7 @@
      "title": "iPhone 13 mini sehr guter Zustand",
      "price": 250,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-mini-sehr-guter-zustand/3606687107-173-3358",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606686278": {
@@ -56684,7 +57074,7 @@
      "title": "Apple iPhone",
      "price": 195,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone/3606686278-173-1321",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606685733": {
@@ -56692,7 +57082,7 @@
      "title": "iPhone 13 Pro Max 256 GB Gold",
      "price": 550,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-max-256-gb-gold/3606685733-173-2095",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606683099": {
@@ -56700,7 +57090,7 @@
      "title": "Apple iPhone 13 mini – 128 GB – Pink – Top Zustand",
      "price": 190,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-mini-128-gb-pink-top-zustand/3606683099-173-20666",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606682545": {
@@ -56708,7 +57098,7 @@
      "title": "iPhone 13 128gb",
      "price": 200,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-128gb/3606682545-173-1283",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606680677": {
@@ -56716,7 +57106,7 @@
      "title": "Apple iPhone 13 grün 128 GB",
      "price": 222,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-gruen-128-gb/3606680677-173-381",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606679801": {
@@ -56724,7 +57114,7 @@
      "title": "iPhone 13 pro",
      "price": 230,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro/3606679801-173-7975",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606679189": {
@@ -56732,7 +57122,7 @@
      "title": "iPhone 13 Pro 128 GB",
      "price": 250,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-128-gb/3606679189-173-2960",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606678155": {
@@ -56740,7 +57130,7 @@
      "title": "Apple iPhone 13 – 256 GB – Midnight – sehr gepflegt – OVP",
      "price": 269,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-256-gb-midnight-sehr-gepflegt-ovp/3606678155-173-8411",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606677545": {
@@ -56748,7 +57138,7 @@
      "title": "iPhone 13 Pro 128 GB",
      "price": 250,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-128-gb/3606677545-173-3509",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606676436": {
@@ -56756,7 +57146,7 @@
      "title": "Iphone 13 128GB",
      "price": 270,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-128gb/3606676436-173-8112",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606675373": {
@@ -56765,14 +57155,14 @@
      "price": 250,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-pro-gold-256gb/3606675373-173-9638",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606675293": {
      "first_seen": "2026-12-23T23:00:10+00:00",
      "title": "iPhone 13 Pro Max 256GB Blau, 100% Akkukapazität",
      "price": 360,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-max-256gb-blau-100-akkukapazitaet/3606675293-173-3825",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606675263": {
@@ -56780,7 +57170,7 @@
      "title": "iPhone 13 mini 128 GB Blau, voll funktionsfähig, Akku 74 %",
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-mini-128-gb-blau-voll-funktionsfaehig-akku-74-/3606675263-173-2556",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606674523": {
@@ -56788,7 +57178,7 @@
      "title": "iPhone 13 Pro 256GB Dual sim",
      "price": 299,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-256gb-dual-sim/3606674523-173-20154",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606673773": {
@@ -56796,7 +57186,7 @@
      "title": "Apple iPhone 15 Pro 128GB Titan SchwarzMTV13ZD/A Black Titanium",
      "price": 430,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-15-pro-128gb-titan-schwarzmtv13zd-a-black-titanium/3606673773-173-4498",
-     "last_seen": "2026-12-23T23:00:10+00:00",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     },
     "3606673681": {
@@ -56805,7 +57195,7 @@
      "price": 215,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-rosa/3606673681-173-359",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606673313": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56813,7 +57203,7 @@
      "price": 250,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-256gb/3606673313-173-9064",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606672639": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56821,7 +57211,7 @@
      "price": 300,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-pro-max-128-gb-graphit-guter-zustand/3606672639-173-314",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606672390": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56829,7 +57219,7 @@
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-128-gb/3606672390-173-1316",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606670236": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56837,7 +57227,7 @@
      "price": 220,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-zu-verkaufen/3606670236-173-3101",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606669745": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56845,7 +57235,7 @@
      "price": 250,
      "url": "https://www.kleinanzeigen.de/s-anzeige/phone-13-128-gb/3606669745-173-530",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606669721": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56853,7 +57243,7 @@
      "price": 215,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-128gb/3606669721-173-5388",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606669672": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56861,7 +57251,7 @@
      "price": 275,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-promax/3606669672-173-1552",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606665716": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56869,7 +57259,7 @@
      "price": 180,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-128-gb-dunkelblau-midnight-mit-ovp/3606665716-173-13590",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606669524": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56877,7 +57267,7 @@
      "price": 350,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro/3606669524-173-2128",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606667005": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56885,7 +57275,7 @@
      "price": 200,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-256-gb-schwarz/3606667005-173-9270",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606666689": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56893,7 +57283,7 @@
      "price": 300,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-128gb-in-grau/3606666689-173-9455",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606666297": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56901,7 +57291,7 @@
      "price": 300,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-max-128gb-alpine-green/3606666297-173-1874",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606666170": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56909,7 +57299,7 @@
      "price": 200,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-128gb/3606666170-173-1981",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606664931": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56917,7 +57307,7 @@
      "price": 299,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-mac-256-gb/3606664931-173-136",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606664773": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56925,7 +57315,7 @@
      "price": 250,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-128gb/3606664773-173-21258",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606664322": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56933,7 +57323,7 @@
      "price": 350,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-mini-512gb-schwarz-sehr-guter-zustand-ovp/3606664322-173-6823",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606664044": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56941,7 +57331,7 @@
      "price": 450,
      "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-pro-alpingruen-1-tb/3606664044-173-3622",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606662485": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56949,7 +57339,7 @@
      "price": 300,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-128gb/3606662485-173-2229",
      "last_seen": "2026-12-23T23:00:10+00:00",
-     "active": true
+     "active": false
     },
     "3606662366": {
      "first_seen": "2026-12-23T23:00:10+00:00",
@@ -56957,13 +57347,186 @@
      "price": 200,
      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-im-sehr-guten-zustand/3606662366-173-3032",
      "last_seen": "2026-12-23T23:00:10+00:00",
+     "active": false
+    },
+    "3606716633": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "Apple iPhone 13, 512GB, Blau",
+     "price": 250,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-512gb-blau/3606716633-173-27842",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606716382": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "Apple iPhone 13, 128GB, Schwarz, 90% Akkukapazität",
+     "price": 309,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-128gb-schwarz-90-akkukapazitaet/3606716382-173-2021",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606716053": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "iPhone 13 Pro 256GB",
+     "price": 299,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-256gb/3606716053-173-5178",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606715567": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "Apple iPhone 13, 97% Akkukapazität",
+     "price": 155,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-97-akkukapazitaet/3606715567-173-2128",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606713179": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "iPhone 13 Pro Max wie neu 125GB",
+     "price": 170,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-max-wie-neu-125gb/3606713179-406-19323",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606712401": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "iPhone 13 Pro Max 256 GB Gold mit OVP",
+     "price": 320,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-max-256-gb-gold-mit-ovp/3606712401-173-3456",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606711932": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "Apple iPhone 13 – 256 GB – Guter Zustand – Akku 84%",
+     "price": 280,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-256-gb-guter-zustand-akku-84-/3606711932-173-4348",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606709952": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "Iphone 13 Pro 128GB | Akku 89%",
+     "price": 300,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-128gb-akku-89-/3606709952-173-6821",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606709500": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "iPhone 13 mini in grün 128gb Akku ist 73% aber hält richtig gut",
+     "price": 200,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-mini-in-gruen-128gb-akku-ist-73-aber-haelt-richtig-gut/3606709500-173-1934",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606707990": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "iPhone 13/Weiß",
+     "price": 220,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-weiss/3606707990-173-7155",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606707885": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "IPhone 13 128 gb",
+     "price": 219,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-128-gb/3606707885-173-1548",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606707157": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "⭐️ APPLE iPhone 13 Pro 128GB ⭐️100% Gebraucht Garantie⭐️",
+     "price": 279,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/-apple-iphone-13-pro-128gb-100-gebraucht-garantie-/3606707157-173-3391",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606704831": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "iPhone 13 128GB TOP Zustand (Akku 90%) mit OVP",
+     "price": 220,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-128gb-top-zustand-akku-90-mit-ovp/3606704831-173-6433",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606704222": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "iPhone 13 Pro",
+     "price": 330,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro/3606704222-173-3445",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606704083": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "Apple iPhone 13 Pro – 128 GB – Schwarz – Top Zustand",
+     "price": 260,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-pro-128-gb-schwarz-top-zustand/3606704083-173-20666",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606704000": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "Apple iPhone 13 – Grün – 128 GB – voll funktionsfähig",
+     "price": 250,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-gruen-128-gb-voll-funktionsfaehig/3606704000-173-1716",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606702646": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "Apple iPhone 13 Pro Max 256 GB",
+     "price": 380,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-pro-max-256-gb/3606702646-173-1604",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606702568": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "Apple iPhone 13 in Rot – 128 GB – voll funktionsfähig",
+     "price": 250,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-in-rot-128-gb-voll-funktionsfaehig/3606702568-173-1716",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606701321": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "iPhone 13 mini 128gb Mitternacht",
+     "price": 225,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-mini-128gb-mitternacht/3606701321-173-3650",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606700620": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "Apple iPhone 13 mini – 128 GB – Weiß – neuwertig",
+     "price": 220,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-13-mini-128-gb-weiss-neuwertig/3606700620-173-20666",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606699753": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "iPhone 13 Pro Max Blau 256 GB",
+     "price": 380,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-max-blau-256-gb/3606699753-173-18531",
+     "last_seen": "2026-12-24T03:19:15+00:00",
+     "active": true
+    },
+    "3606699542": {
+     "first_seen": "2026-12-24T03:19:15+00:00",
+     "title": "iPhone 13 Pro – 256 GB – mit OVP",
+     "price": 250,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-13-pro-256-gb-mit-ovp/3606699542-173-1826",
+     "last_seen": "2026-12-24T03:19:15+00:00",
      "active": true
     }
    },
    "notified": [
-    "3592027561",
-    "3592601184",
-    "3592574432",
     "3592606543",
     "3592584325",
     "3592577231",
@@ -57460,12 +58023,15 @@
     "3606682545",
     "3606667005",
     "3606666170",
-    "3606662366"
+    "3606662366",
+    "3606715567",
+    "3606713179",
+    "3606709500"
    ]
   },
   "gta-6": {
    "threshold": 50.0,
-   "baseline": 127.0,
+   "baseline": 127,
    "snapshots": [
     {
      "t": "2026-11-22T18:19:14+00:00",
@@ -58054,6 +58620,13 @@
      "median": 128,
      "min": 1,
      "p25": 22
+    },
+    {
+     "t": "2026-12-24T03:19:21+00:00",
+     "count": 52,
+     "median": 128,
+     "min": 1,
+     "p25": 16
     }
    ],
    "listings": {
@@ -68293,7 +68866,7 @@
      "price": 140,
      "url": "https://www.kleinanzeigen.de/s-anzeige/sony-ps5-dualsense-controller-gta-vi-6-black-limited-edition/3592207110-168-3478",
      "last_seen": "2026-12-23T23:00:15+00:00",
-     "active": true,
+     "active": false,
      "prev_price": 150
     },
     "3592204120": {
@@ -75617,8 +76190,8 @@
      "title": "GTA 6 Buckme Karten Halter hochwertig",
      "price": 5,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-buckme-karten-halter-hochwertig/3600852854-227-5413",
-     "last_seen": "2026-12-23T17:22:30+00:00",
-     "active": false
+     "last_seen": "2026-12-24T03:19:21+00:00",
+     "active": true
     },
     "3602338220": {
      "first_seen": "2026-12-18T12:51:26+00:00",
@@ -78207,7 +78780,7 @@
      "title": "NEU PS5 PlayStation Controller + TMR Sticks Anti Stickdrift GTA6",
      "price": 89,
      "url": "https://www.kleinanzeigen.de/s-anzeige/neu-ps5-playstation-controller-tmr-sticks-anti-stickdrift-gta6/3602026256-279-17084",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3604707931": {
@@ -78264,7 +78837,7 @@
      "price": 95,
      "url": "https://www.kleinanzeigen.de/s-anzeige/neu-ps5-playstation-controller-tmr-sticks-anti-stickdrift-gta6/3602025164-279-17084",
      "last_seen": "2026-12-23T23:00:15+00:00",
-     "active": true
+     "active": false
     },
     "3604795074": {
      "first_seen": "2026-12-21T08:58:48+00:00",
@@ -80178,7 +80751,7 @@
      "title": "Gta 6 Controller Ps5",
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-controller-ps5/3606552668-168-9024",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606544816": {
@@ -80194,7 +80767,7 @@
      "title": "PS5 GTA 6 DualSense Controller – Limited Edition – Weiß",
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-gta-6-dualsense-controller-limited-edition-weiss/3606523726-168-7654",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606526859": {
@@ -80202,7 +80775,7 @@
      "title": "ps5 Controller Halter gta6",
      "price": 10,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-controller-halter-gta6/3606526859-227-1022",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606520018": {
@@ -80210,7 +80783,7 @@
      "title": "GTA 6 The Album",
      "price": 65,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-the-album/3606520018-78-5191",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606510299": {
@@ -80218,7 +80791,7 @@
      "title": "Sony DualSense Wireless Controller Grand Theft Auto Limited GTA 6",
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/sony-dualsense-wireless-controller-grand-theft-auto-limited-gta-6/3606510299-279-22984",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606509231": {
@@ -80226,7 +80799,7 @@
      "title": "Sony DualSense Wireless Controller Limited Edition GTA 6",
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/sony-dualsense-wireless-controller-limited-edition-gta-6/3606509231-279-22984",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606484935": {
@@ -80234,7 +80807,7 @@
      "title": "GTA 6 Buckme Premium Kartenhülle Schwarz Gold EC-Karte Card Cover",
      "price": 1,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-buckme-premium-kartenhuelle-schwarz-gold-ec-karte-card-cover/3606484935-156-2476",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606476429": {
@@ -80242,7 +80815,7 @@
      "title": "Sony DualSense GTA VI Limited Edition (GTA 6) - PS5 Controller",
      "price": 140,
      "url": "https://www.kleinanzeigen.de/s-anzeige/sony-dualsense-gta-vi-limited-edition-gta-6-ps5-controller/3606476429-279-8349",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606457931": {
@@ -80250,7 +80823,7 @@
      "title": "DualSense Controller GTA 6 Edition – Schwarz",
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/dualsense-controller-gta-6-edition-schwarz/3606457931-279-4298",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606455912": {
@@ -80258,7 +80831,7 @@
      "title": "GTA 6 Limited Edition DualSense Controller schwarz",
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-limited-edition-dualsense-controller-schwarz/3606455912-168-797",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606454490": {
@@ -80266,7 +80839,7 @@
      "title": "PS5 DualSense Controller GTA 6 Limited Edition – Neu in OVP",
      "price": 200,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-dualsense-controller-gta-6-limited-edition-neu-in-ovp/3606454490-279-9684",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606452239": {
@@ -80282,7 +80855,7 @@
      "title": "PS5 GTA 6 VI CONTROLLER SONY LIMITED",
      "price": 105,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-gta-6-vi-controller-sony-limited/3606443510-279-7533",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606442319": {
@@ -80290,7 +80863,7 @@
      "title": "Grand Theft Auto VI - GTA 6 - Verpackung + Poster",
      "price": 30,
      "url": "https://www.kleinanzeigen.de/s-anzeige/grand-theft-auto-vi-gta-6-verpackung-poster/3606442319-234-2468",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606440691": {
@@ -80298,7 +80871,7 @@
      "title": "Playstation 5 Controller GTA6",
      "price": 250,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-controller-gta6/3606440691-168-2938",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606435980": {
@@ -80306,7 +80879,7 @@
      "title": "Gta 6 controller limitiert OVP NEU",
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-controller-limitiert-ovp-neu/3606435980-168-20462",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606437851": {
@@ -80314,7 +80887,7 @@
      "title": "Miami Heat Vice City Arena Tee / GTA 6",
      "price": 80,
      "url": "https://www.kleinanzeigen.de/s-anzeige/miami-heat-vice-city-arena-tee-gta-6/3606437851-160-3478",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606423558": {
@@ -80322,7 +80895,7 @@
      "title": "GTA 6 Controller schwarz Neu und original verpackt",
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-controller-schwarz-neu-und-original-verpackt/3606423558-279-1105",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606427046": {
@@ -80330,7 +80903,7 @@
      "title": "GTA 6 - Soundtrack zum Spiel / wie Neu / 2 CD's / Album",
      "price": 4,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-soundtrack-zum-spiel-wie-neu-2-cd-s-album/3606427046-78-7654",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606389397": {
@@ -80338,7 +80911,7 @@
      "title": "PS5 Controller Halter (Ständer) im GTA 6 Design – für DualSense",
      "price": 6,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-controller-halter-staender-im-gta-6-design-fuer-dualsense/3606389397-279-21775",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606406604": {
@@ -80346,7 +80919,7 @@
      "title": "GTA 6 Controller + OVP - Wie Neu",
      "price": 100,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-controller-ovp-wie-neu/3606406604-279-4956",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606392598": {
@@ -80354,7 +80927,7 @@
      "title": "*** GTA 6 / Controller / Halterung / PS / Playstation / Xbox ***",
      "price": 5,
      "url": "https://www.kleinanzeigen.de/s-anzeige/-gta-6-controller-halterung-ps-playstation-xbox-/3606392598-168-2700",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606385356": {
@@ -80362,7 +80935,7 @@
      "title": "GTA 6 Wendeposter mit Karte",
      "price": 5,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-wendeposter-mit-karte/3606385356-234-9505",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606370403": {
@@ -80370,7 +80943,7 @@
      "title": "PlayStation 5 Controller GTA 6",
      "price": 190,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-controller-gta-6/3606370403-168-2780",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606366164": {
@@ -80378,7 +80951,7 @@
      "title": "PlayStation Controllerhalter GTA 6",
      "price": 15,
      "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-controllerhalter-gta-6/3606366164-279-4376",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606362465": {
@@ -80387,7 +80960,7 @@
      "price": 140,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-ps5-dualsense-controller-weiss-neu/3606362465-279-2812",
      "last_seen": "2026-12-23T23:00:15+00:00",
-     "active": true
+     "active": false
     },
     "3606356869": {
      "first_seen": "2026-12-23T17:22:30+00:00",
@@ -80546,7 +81119,7 @@
      "title": "GTA6 PS5 DualSense Limited Edition Controller PlayStation 5 NEU",
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta6-ps5-dualsense-limited-edition-controller-playstation-5-neu/3606698612-279-5473",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606696138": {
@@ -80554,7 +81127,7 @@
      "title": "GTA 6 Grand Theft Auto VI The Album Vinyl Pink Violett NEU OVP",
      "price": 50,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-grand-theft-auto-vi-the-album-vinyl-pink-violett-neu-ovp/3606696138-78-9445",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606689818": {
@@ -80562,7 +81135,7 @@
      "title": "GTA 6 Miami Heat Vice City Satin Jacke Jersey L Bomberjacke NBA",
      "price": 325,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-miami-heat-vice-city-satin-jacke-jersey-l-bomberjacke-nba/3606689818-160-23094",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606682772": {
@@ -80571,14 +81144,14 @@
      "price": 40,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-vi-6-aufsteller-kein-spiel-standee-137-x-45/3606682772-227-3390",
      "last_seen": "2026-12-23T23:00:15+00:00",
-     "active": true
+     "active": false
     },
     "3606675288": {
      "first_seen": "2026-12-23T23:00:15+00:00",
      "title": "PS5 Controller Umbau-Kit GTA 6 Lucia Design",
      "price": 15,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-controller-umbau-kit-gta-6-lucia-design/3606675288-279-1649",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606677871": {
@@ -80586,7 +81159,7 @@
      "title": "Nike Air Force 1 Travis Scott GTA 6",
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nike-air-force-1-travis-scott-gta-6/3606677871-159-1881",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606649588": {
@@ -80594,7 +81167,7 @@
      "title": "Lucia aus GTA 6",
      "price": 15,
      "url": "https://www.kleinanzeigen.de/s-anzeige/lucia-aus-gta-6/3606649588-234-5972",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606646770": {
@@ -80602,7 +81175,7 @@
      "title": "Ich suche ein ps5 gta6 controller.",
      "price": 120,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ich-suche-ein-ps5-gta6-controller-/3606646770-279-1406",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606640732": {
@@ -80610,7 +81183,7 @@
      "title": "Xbox One S mit GTA 6 Vorinstalliert!",
      "price": 200,
      "url": "https://www.kleinanzeigen.de/s-anzeige/xbox-one-s-mit-gta-6-vorinstalliert-/3606640732-279-8473",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606638875": {
@@ -80618,7 +81191,7 @@
      "title": "Alpine GTA Abdeckung Steuergerät – Schwarzer Cord / Velours v6 Gt",
      "price": 95,
      "url": "https://www.kleinanzeigen.de/s-anzeige/alpine-gta-abdeckung-steuergeraet-schwarzer-cord-velours-v6-gt/3606638875-223-5244",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606633455": {
@@ -80626,7 +81199,7 @@
      "title": "Sony DualSense PS5 Controller GTA6 Limited Edition NEU",
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/sony-dualsense-ps5-controller-gta6-limited-edition-neu/3606633455-279-2138",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606621435": {
@@ -80634,7 +81207,7 @@
      "title": "Nike Air Force 1 x Travis Scott GTA 6 - schwarz - US10,5/EU44,5",
      "price": 7,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nike-air-force-1-x-travis-scott-gta-6-schwarz-us10-5-eu44-5/3606621435-158-1740",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606620767": {
@@ -80642,7 +81215,7 @@
      "title": "GTA 6 VI Soundtrack – Justice 3LP Crystal Clear Vinyl – NEU OVP",
      "price": 99,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-vi-soundtrack-justice-3lp-crystal-clear-vinyl-neu-ovp/3606620767-78-349",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606620029": {
@@ -80650,7 +81223,7 @@
      "title": "GTA VI GTA 6 Oakley Sonnenbrille Vice City Collectors Box",
      "price": 175,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-vi-gta-6-oakley-sonnenbrille-vice-city-collectors-box/3606620029-234-7520",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606596062": {
@@ -80658,7 +81231,7 @@
      "title": "GTA 6 Miami Heat Vice City NBA Trikots #6",
      "price": 3,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-miami-heat-vice-city-nba-trikots-6/3606596062-160-18511",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606591369": {
@@ -80666,7 +81239,7 @@
      "title": "GTA 6 Werbeplakat / Poster",
      "price": 50,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-werbeplakat-poster/3606591369-234-4630",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606583601": {
@@ -80674,7 +81247,7 @@
      "title": "GTA VI PS5 DualSense Controller – Limited Edition schwarz | GTA 6",
      "price": 135,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-vi-ps5-dualsense-controller-limited-edition-schwarz-gta-6/3606583601-168-4320",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606583737": {
@@ -80682,7 +81255,7 @@
      "title": "PS5 DualSense Controller – GTA VI Limited Edition weiß | GTA 6",
      "price": 135,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ps5-dualsense-controller-gta-vi-limited-edition-weiss-gta-6/3606583737-168-4320",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606583189": {
@@ -80690,7 +81263,7 @@
      "title": "Gta 6 Poster Neu Weihnachtsgeschenk",
      "price": 7,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-poster-neu-weihnachtsgeschenk/3606583189-234-8390",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606574861": {
@@ -80698,7 +81271,7 @@
      "title": "GTA 6 Poster Leonida",
      "price": 20,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-poster-leonida/3606574861-234-4630",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606569045": {
@@ -80706,23 +81279,24 @@
      "title": "GTA 6 Controller- NEU & OVP",
      "price": 200,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-controller-neu-ovp/3606569045-279-2187",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606571337": {
      "first_seen": "2026-12-23T23:00:15+00:00",
      "title": "Grand Theft Auto VI - Vice City Beach Tennisset - GTA 6 - Neu",
-     "price": 199,
+     "price": 189,
      "url": "https://www.kleinanzeigen.de/s-anzeige/grand-theft-auto-vi-vice-city-beach-tennisset-gta-6-neu/3606571337-234-1889",
-     "last_seen": "2026-12-23T23:00:15+00:00",
-     "active": true
+     "last_seen": "2026-12-24T03:19:21+00:00",
+     "active": true,
+     "prev_price": 199
     },
     "3606564247": {
      "first_seen": "2026-12-23T23:00:15+00:00",
      "title": "GTA 6 Limited Edition schwarzer Controller / PS5 Controller",
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-limited-edition-schwarzer-controller-ps5-controller/3606564247-279-9453",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     },
     "3606451339": {
@@ -80730,7 +81304,31 @@
      "title": "GTA 6 panini Grand Theft Auto VI Sports Trading Card Collection",
      "price": 280,
      "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-panini-grand-theft-auto-vi-sports-trading-card-collection/3606451339-234-25015",
-     "last_seen": "2026-12-23T23:00:15+00:00",
+     "last_seen": "2026-12-24T03:19:21+00:00",
+     "active": true
+    },
+    "3606716218": {
+     "first_seen": "2026-12-24T03:19:21+00:00",
+     "title": "GTA6 Controller PS5 *NEU*",
+     "price": 150,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/gta6-controller-ps5-neu-/3606716218-168-9377",
+     "last_seen": "2026-12-24T03:19:21+00:00",
+     "active": true
+    },
+    "1462148381": {
+     "first_seen": "2026-12-24T03:19:21+00:00",
+     "title": "TOP Ferienhaus Dänemark, 2027 frei, WiFi, GTA 6, Pool, Sauna,Hund",
+     "price": 299,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/top-ferienhaus-daenemark-2027-frei-wifi-gta-6-pool-sauna-hund/1462148381-275-3110",
+     "last_seen": "2026-12-24T03:19:21+00:00",
+     "active": true
+    },
+    "3606702596": {
+     "first_seen": "2026-12-24T03:19:21+00:00",
+     "title": "GTA 6 – Neu & originalverpackt – 75 €",
+     "price": 75,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/gta-6-neu-originalverpackt-75-/3606702596-79-27966",
+     "last_seen": "2026-12-24T03:19:21+00:00",
      "active": true
     }
    },
@@ -81239,7 +81837,7 @@
   },
   "nintendo-switch": {
    "threshold": 320.0,
-   "baseline": 400.0,
+   "baseline": 400,
    "snapshots": [
     {
      "t": "2026-11-23T20:59:04+00:00",
@@ -81786,6 +82384,13 @@
      "median": 400,
      "min": 150,
      "p25": 240
+    },
+    {
+     "t": "2026-12-24T03:19:26+00:00",
+     "count": 49,
+     "median": 400,
+     "min": 150,
+     "p25": 250
     }
    ],
    "listings": {
@@ -82093,7 +82698,7 @@
      "title": "Nintendo Switch 2 Konsole – Neu & Originalverpackt",
      "price": 439,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-konsole-neu-originalverpackt/3580613174-279-4313",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3580596542": {
@@ -95472,10 +96077,11 @@
     "3598912906": {
      "first_seen": "2026-12-18T05:28:15+00:00",
      "title": "Switch OLED inkl. 4 Spiele und 2 Docking Stations",
-     "price": 349,
+     "price": 333,
      "url": "https://www.kleinanzeigen.de/s-anzeige/switch-oled-inkl-4-spiele-und-2-docking-stations/3598912906-279-8173",
-     "last_seen": "2026-12-18T05:28:15+00:00",
-     "active": false
+     "last_seen": "2026-12-24T03:19:26+00:00",
+     "active": true,
+     "prev_price": 349
     },
     "3561177273": {
      "first_seen": "2026-12-18T12:51:31+00:00",
@@ -98864,7 +99470,7 @@
      "price": 500,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-mit-6-spielen-und-2-zusaetzlichen-controllern/3580830316-227-1769",
      "last_seen": "2026-12-23T23:00:19+00:00",
-     "active": true
+     "active": false
     },
     "3605253828": {
      "first_seen": "2026-12-22T01:29:00+00:00",
@@ -99514,7 +100120,7 @@
      "title": "Nintendo Switch 2 + Pokémon Pokopia – neuwertig, 5 Monate alt",
      "price": 450,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-pok-mon-pokopia-neuwertig-5-monate-alt/3605940568-227-645",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3605921572": {
@@ -99779,7 +100385,7 @@
      "title": "OVP Switch OLED inkl. Tasche & 200gb SD",
      "price": 250,
      "url": "https://www.kleinanzeigen.de/s-anzeige/ovp-switch-oled-inkl-tasche-200gb-sd/3605416821-279-1020",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606163637": {
@@ -99820,14 +100426,14 @@
      "price": 200,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-zelda-pro-controller-zelda-spiel-holo-folie-/3606560166-227-30153",
      "last_seen": "2026-12-23T23:00:19+00:00",
-     "active": true
+     "active": false
     },
     "3606555162": {
      "first_seen": "2026-12-23T17:22:35+00:00",
      "title": "Nintendo Switch OLED Originalverpackt",
      "price": 230,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-oled-originalverpackt/3606555162-279-1088",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606554177": {
@@ -99843,7 +100449,7 @@
      "title": "Nintendo Switch 2 Konsole NEU und OVP mit Rechnung",
      "price": 400,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-konsole-neu-und-ovp-mit-rechnung/3606546550-279-1457",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606546049": {
@@ -99851,7 +100457,7 @@
      "title": "Nintendo Switch 2 - Neu & Originalverpackt",
      "price": 360,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-neu-originalverpackt/3606546049-227-7495",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true,
      "prev_price": 370
     },
@@ -99868,7 +100474,7 @@
      "title": "Nintendo Switch 2 + Nintendo Switch Sports Resort Set",
      "price": 450,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-nintendo-switch-sports-resort-set/3606520068-279-2022",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606519990": {
@@ -99876,7 +100482,7 @@
      "title": "Nintendo Switch 2 Neu, Versiegelt, ungeöffnet",
      "price": 400,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-neu-versiegelt-ungeoeffnet/3606519990-279-3356",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606517727": {
@@ -99884,7 +100490,7 @@
      "title": "Nintendo Switch 2 – wie neu!",
      "price": 410,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-wie-neu-/3606517727-279-5196",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606517491": {
@@ -99892,7 +100498,7 @@
      "title": "NEU + ungeöffnet NINTENDO Switch 2 + Nintendo Switch Sports",
      "price": 420,
      "url": "https://www.kleinanzeigen.de/s-anzeige/neu-ungeoeffnet-nintendo-switch-2-nintendo-switch-sports/3606517491-227-5212",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606517037": {
@@ -99900,7 +100506,7 @@
      "title": "Nintendo Switch V2 Neon Rot Blau mit Zubehör + 1 Spiel",
      "price": 180,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-v2-neon-rot-blau-mit-zubehoer-1-spiel/3606517037-279-992",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true,
      "prev_price": 220
     },
@@ -99909,7 +100515,7 @@
      "title": "Nintendo Switch 2 mit Mariokart World Neu OVP Versiegelt",
      "price": 470,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-mit-mariokart-world-neu-ovp-versiegelt/3606514993-279-1949",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606514289": {
@@ -99917,7 +100523,7 @@
      "title": "Nintendo Switch 2",
      "price": 420,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2/3606514289-279-18902",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606514149": {
@@ -99925,7 +100531,7 @@
      "title": "Nintendo Switch 2 - Spielkonsole HLE neue EU version Neu OVP",
      "price": 425,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-spielkonsole-hle-neue-eu-version-neu-ovp/3606514149-279-1949",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606476758": {
@@ -99933,7 +100539,7 @@
      "title": "Nintendo Switch Komplettset Zubehör – 2 Controller neu",
      "price": 170,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-komplettset-zubehoer-2-controller-neu/3606476758-279-1953",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606470386": {
@@ -99941,7 +100547,7 @@
      "title": "Nintendo Switch 2 Konsole Neu",
      "price": 410,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-konsole-neu/3606470386-279-1985",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606470067": {
@@ -99949,7 +100555,7 @@
      "title": "Nintendo Switch 2 Neu in OVP nur für Fotos geöffnet (Doppelkauf)",
      "price": 430,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-neu-in-ovp-nur-fuer-fotos-geoeffnet-doppelkauf-/3606470067-279-3493",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606463542": {
@@ -99957,7 +100563,7 @@
      "title": "Nintendo Switch OLED - OVP - neuwertig - Komplettset",
      "price": 229,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-oled-ovp-neuwertig-komplettset/3606463542-279-3473",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606448250": {
@@ -99965,7 +100571,7 @@
      "title": "Nintendo Switch 2 The Legend of Zelda Case und Zubehör",
      "price": 150,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-the-legend-of-zelda-case-und-zubehoer/3606448250-227-7853",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606414971": {
@@ -99974,7 +100580,7 @@
      "price": 460,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-konsole-neu-in-ovp/3606414971-279-1461",
      "last_seen": "2026-12-23T23:00:19+00:00",
-     "active": true
+     "active": false
     },
     "3606414556": {
      "first_seen": "2026-12-23T17:22:35+00:00",
@@ -100149,7 +100755,7 @@
      "title": "Nintendo Switch 2 Konsole - Neuwertig",
      "price": 350,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-konsole-neuwertig/3606696361-279-9038",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606694126": {
@@ -100157,7 +100763,7 @@
      "title": "Nintendo Switch Konsole - fast neu",
      "price": 220,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-konsole-fast-neu/3606694126-279-6416",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606693145": {
@@ -100166,14 +100772,14 @@
      "price": 255,
      "url": "https://www.kleinanzeigen.de/s-anzeige/neuwertige-nintendo-switch-2-pro-controller-case-u-donkey-kong/3606693145-279-3105",
      "last_seen": "2026-12-23T23:00:19+00:00",
-     "active": true
+     "active": false
     },
     "3606691320": {
      "first_seen": "2026-12-23T23:00:19+00:00",
      "title": "Nintendo Switch 2 Konsole Neu in OVP",
      "price": 400,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-konsole-neu-in-ovp/3606691320-279-5323",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606689421": {
@@ -100181,7 +100787,7 @@
      "title": "Nintendo Switch 2 Sports Resort + Kamera – NEU & OVP",
      "price": 500,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-sports-resort-kamera-neu-ovp/3606689421-227-1403",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606683417": {
@@ -100189,7 +100795,7 @@
      "title": "Nintendo Switch 2 Konsole inkl. Mario Kart World",
      "price": 430,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-konsole-inkl-mario-kart-world/3606683417-279-2617",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606677840": {
@@ -100197,7 +100803,7 @@
      "title": "Nintendo Switch 2 - NEU & Unbenutzt - inkl.Garantie",
      "price": 270,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-neu-unbenutzt-inkl-garantie/3606677840-279-8975",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606674933": {
@@ -100205,7 +100811,7 @@
      "title": "Nintendo Switch 2 Konsole Neu und Unbenutzt 2026",
      "price": 470,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-konsole-neu-und-unbenutzt-2026/3606674933-279-18851",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606651448": {
@@ -100213,7 +100819,7 @@
      "title": "Nintendo Switch OLED Weiß – Wie neu, 256GB, Tasche & OVP",
      "price": 269,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-oled-weiss-wie-neu-256gb-tasche-ovp/3606651448-279-6478",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3557377690": {
@@ -100221,7 +100827,7 @@
      "title": "Nintendo Switch 2 + Tomodachi Life 2, neuwertig OVP",
      "price": 430,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-tomodachi-life-2-neuwertig-ovp/3557377690-279-4250",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606647985": {
@@ -100229,7 +100835,7 @@
      "title": "Nintendo Switch 2 Wie neu",
      "price": 420,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-wie-neu/3606647985-279-4720",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606646258": {
@@ -100237,7 +100843,7 @@
      "title": "Nintendo Switch 2 Konsole 256GB NEU unbenutzt OVP inkl. Joy-Con 2",
      "price": 444,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-konsole-256gb-neu-unbenutzt-ovp-inkl-joy-con-2/3606646258-227-2002",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606641576": {
@@ -100245,7 +100851,7 @@
      "title": "Nintendo Switch 2 Konsole in Originalverpackung NEU mit Rechnung",
      "price": 420,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-konsole-in-originalverpackung-neu-mit-rechnung/3606641576-279-1944",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606637785": {
@@ -100253,7 +100859,7 @@
      "title": "Nintendo switch2 konsole mit rechnung 2x kurz genutzt wie neu!",
      "price": 400,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch2-konsole-mit-rechnung-2x-kurz-genutzt-wie-neu-/3606637785-279-1981",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606634612": {
@@ -100261,7 +100867,7 @@
      "title": "Nintendo Switch 2 mit Mariokart World HAE Neu OVP mit Rechnung",
      "price": 470,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-mit-mariokart-world-hae-neu-ovp-mit-rechnung/3606634612-279-1949",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606622142": {
@@ -100269,7 +100875,7 @@
      "title": "Nintendo Switch 2 Neu & OVP",
      "price": 450,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-neu-ovp/3606622142-279-8993",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606620980": {
@@ -100277,7 +100883,7 @@
      "title": "Nintendo Switch 2 (Neu, ungeöffnet). Neueste EU-Version + Schutz",
      "price": 439,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-neu-ungeoeffnet-neueste-eu-version-schutz/3606620980-227-4792",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606614838": {
@@ -100285,7 +100891,7 @@
      "title": "Nintendo Switch 2 Konsole+Sports Resort+Joy-Con 4er Set NEU+OVP",
      "price": 490,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-konsole-sports-resort-joy-con-4er-set-neu-ovp/3606614838-279-4206",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606614003": {
@@ -100293,7 +100899,7 @@
      "title": "TOP Nintendo Switch V2 + OVP + 3 Controller + 3 Spiele -NEUWERTIG",
      "price": 180,
      "url": "https://www.kleinanzeigen.de/s-anzeige/top-nintendo-switch-v2-ovp-3-controller-3-spiele-neuwertig/3606614003-279-786",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606602253": {
@@ -100301,7 +100907,7 @@
      "title": "Nintendo switch neu",
      "price": 190,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-neu/3606602253-279-3433",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606601897": {
@@ -100309,7 +100915,7 @@
      "title": "Nintendo Switch topzustand wie neu sehr wenig benutzt",
      "price": 220,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-topzustand-wie-neu-sehr-wenig-benutzt/3606601897-279-2682",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606598746": {
@@ -100317,7 +100923,7 @@
      "title": "Nintendo Switch 2 – Neu & OVP – Neue Revision",
      "price": 390,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-neu-ovp-neue-revision/3606598746-279-18851",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606597924": {
@@ -100325,7 +100931,7 @@
      "title": "Nintendo Switch V2 Set + OVP + 3 Controller+Mario Spiel NEUWERTIG",
      "price": 160,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-v2-set-ovp-3-controller-mario-spiel-neuwertig/3606597924-279-786",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606588957": {
@@ -100333,7 +100939,7 @@
      "title": "Nintendo Switch OLED weiß wie neu, in OVP + Pro Controller + Dock",
      "price": 320,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-oled-weiss-wie-neu-in-ovp-pro-controller-dock/3606588957-279-9190",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606584515": {
@@ -100341,7 +100947,7 @@
      "title": "Nintendo Switch Spielekonsole »Switch Neon-Rot/Neon-Blau",
      "price": 249,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-spielekonsole-switch-neon-rot-neon-blau/3606584515-279-9188",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606570176": {
@@ -100349,7 +100955,7 @@
      "title": "Nintendo Switch 2 Pro Controller Zelda 40th Anniversary Edition",
      "price": 180,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-pro-controller-zelda-40th-anniversary-edition/3606570176-279-3453",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     },
     "3606570120": {
@@ -100357,7 +100963,31 @@
      "title": "Nintendo Switch 2 + 256 GB Speicherkarte",
      "price": 420,
      "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-256-gb-speicherkarte/3606570120-279-4802",
-     "last_seen": "2026-12-23T23:00:19+00:00",
+     "last_seen": "2026-12-24T03:19:26+00:00",
+     "active": true
+    },
+    "3606714531": {
+     "first_seen": "2026-12-24T03:19:26+00:00",
+     "title": "Nintendo Switch 2 NEU mit Rechnung",
+     "price": 399,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-neu-mit-rechnung/3606714531-227-9299",
+     "last_seen": "2026-12-24T03:19:26+00:00",
+     "active": true
+    },
+    "3606712361": {
+     "first_seen": "2026-12-24T03:19:26+00:00",
+     "title": "Nintendo Switch 2 – Nagelneu & OVP",
+     "price": 350,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-nagelneu-ovp/3606712361-279-2534",
+     "last_seen": "2026-12-24T03:19:26+00:00",
+     "active": true
+    },
+    "3606712188": {
+     "first_seen": "2026-12-24T03:19:26+00:00",
+     "title": "Nintendo Switch 2 + Mario Kart World – Neu & OVP",
+     "price": 350,
+     "url": "https://www.kleinanzeigen.de/s-anzeige/nintendo-switch-2-mario-kart-world-neu-ovp/3606712188-279-2534",
+     "last_seen": "2026-12-24T03:19:26+00:00",
      "active": true
     }
    },
